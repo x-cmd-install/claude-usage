@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/phuryn/claude-usage/releases/352015705",
-  "assets_url": "https://api.github.com/repos/phuryn/claude-usage/releases/352015705/assets",
-  "upload_url": "https://uploads.github.com/repos/phuryn/claude-usage/releases/352015705/assets{?name,label}",
-  "html_url": "https://github.com/phuryn/claude-usage/releases/tag/v1.5.5",
-  "id": 352015705,
+  "url": "https://api.github.com/repos/phuryn/claude-usage/releases/464671828",
+  "assets_url": "https://api.github.com/repos/phuryn/claude-usage/releases/464671828/assets",
+  "upload_url": "https://uploads.github.com/repos/phuryn/claude-usage/releases/464671828/assets{?name,label}",
+  "html_url": "https://github.com/phuryn/claude-usage/releases/tag/v1.7.1",
+  "id": 464671828,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOR8YZi84U-1VZ",
-  "tag_name": "v1.5.5",
+  "node_id": "RE_kwDOR8YZi84bslRU",
+  "tag_name": "v1.7.1",
   "target_commitish": "main",
-  "name": "v1.5.5",
+  "name": "v1.7.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-07-10T09:55:52Z",
-  "updated_at": "2026-07-10T09:56:50Z",
-  "published_at": "2026-07-10T09:56:50Z",
+  "created_at": "2026-12-01T11:25:23Z",
+  "updated_at": "2026-12-01T11:26:36Z",
+  "published_at": "2026-12-01T11:26:36Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/phuryn/claude-usage/releases/assets/472343892",
-      "id": 472343892,
-      "node_id": "RA_kwDOR8YZi84cJ2VU",
-      "name": "claude-usage-phuryn-1.5.5.vsix",
+      "url": "https://api.github.com/repos/phuryn/claude-usage/releases/assets/817114804",
+      "id": 817114804,
+      "node_id": "RA_kwDOR8YZi84wtC60",
+      "name": "claude-usage-phuryn-1.7.1.vsix",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -65,16 +65,15 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 236695,
-      "digest": "sha256:12124ca83e8f9e9c0fc59eca07d89a5787a75aa22c06070fe0bad71f65fe748e",
-      "download_count": 288,
-      "created_at": "2026-07-10T09:56:49Z",
-      "updated_at": "2026-07-10T09:56:49Z",
-      "browser_download_url": "https://github.com/phuryn/claude-usage/releases/download/v1.5.5/claude-usage-phuryn-1.5.5.vsix"
+      "size": 118496,
+      "digest": "sha256:36ee7f480fed34e793e0c9678afe3be82af80fc0f0de9cf18f757adefc41611e",
+      "download_count": 1,
+      "created_at": "2026-12-01T11:26:35Z",
+      "updated_at": "2026-12-01T11:26:35Z",
+      "browser_download_url": "https://github.com/phuryn/claude-usage/releases/download/v1.7.1/claude-usage-phuryn-1.7.1.vsix"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/phuryn/claude-usage/tarball/v1.5.5",
-  "zipball_url": "https://api.github.com/repos/phuryn/claude-usage/zipball/v1.5.5",
-  "body": "## v1.5.5 — 2026-07-10\n\n### Dashboard\n\n- Added an **Est. Cost line overlay** to the Daily Token Usage chart — a legend-toggleable line on a dedicated right-hand axis, priced **per model before the daily aggregation** so multi-model days are costed correctly (#151, thanks @paulabenzar).\n- Fixed **\"This Month\"** (and the other calendar ranges) including the previous month's last day in UTC+ timezones: date-range bounds are now formatted from local calendar components instead of `toISOString()` (UTC). The same local-date helper is now used by `rangeIncludesToday`, so it can no longer disagree with the range bounds near UTC midnight (#151, thanks @paulabenzar).\n\n### Scanner / CLI\n\n- The `today`, `week`, and `stats` commands now run the idempotent schema migration when they open the database, so reading before the next `scan` no longer crashes with `sqlite3.OperationalError: no such column: is_subagent` on a database created before subagent tracking existed. The dashboard already did this; the CLI read path now matches (#153, thanks @iliaal).\n\n### Project / docs\n\n- Documented the `dashboard` command's `--host` / `--port` flags in the README and AGENTS.md — the flags already worked (and are shown in the built-in `USAGE` text) but only the `HOST` / `PORT` environment variables were documented (#150, thanks @subhamchbty).\n\n",
-  "mentions_count": 3
+  "tarball_url": "https://api.github.com/repos/phuryn/claude-usage/tarball/v1.7.1",
+  "zipball_url": "https://api.github.com/repos/phuryn/claude-usage/zipball/v1.7.1",
+  "body": "## v1.7.1 — 2026-12-01\n\n### Project / docs\n\n- Replaced the README and Marketplace screenshots with the v1.7.0 dashboard, showing Claude Code and Codex usage together.\n- Described the Tool filter in the extension's README and added `codex` and `openai` to its Marketplace keywords.\n- Renamed the extension's Marketplace display name to \"Claude Code & Codex Usage by Paweł Huryn\". The extension id is unchanged, so installs update in place.\n\n"
 }
