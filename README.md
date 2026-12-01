@@ -14,15 +14,15 @@ x install claude-usage
 
 ## Code insight
 
-Total: **8,843** lines of code across **32** files in the top 5 languages.
+Total: **15,592** lines of code across **38** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 5,060 | 220 | 536 | 11 |
-| Json | 1,989 | 0 | 0 | 3 |
-| TypeScript | 1,496 | 254 | 173 | 12 |
-| PowerShell | 116 | 34 | 30 | 3 |
-| Sh | 103 | 31 | 21 | 3 |
+| Python | 8,345 | 326 | 799 | 14 |
+| Json | 4,811 | 0 | 0 | 3 |
+| TypeScript | 1,927 | 249 | 207 | 14 |
+| Sh | 182 | 58 | 32 | 4 |
+| PowerShell | 151 | 37 | 30 | 3 |
 
 ## Source
 
@@ -32,34 +32,34 @@ Total: **8,843** lines of code across **32** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.5.5` (2026-07-10)
-- **Last commit**: 2026-07-10
+- **Latest**: `v1.7.1` (2026-12-01)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 2,334 · **Forks**: 415 · **Open issues**: 46 · **Contributors**: 23
+- **Stars**: 2,335 · **Forks**: 415 · **Open issues**: 46 · **Contributors**: 33
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 39 · **Open PRs**: 20 · **Closed issues**: 33 · **Open issues**: 13 · **Commits**: 159
+- **Releases**: 25 · **Merged PRs**: 47 · **Open PRs**: 8 · **Closed issues**: 37 · **Open issues**: 9 · **Commits**: 244
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 3 | 0 | 2 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 6 | 0 | 4 | 0 |
-| last180d | 2026-06-03 | 10 | 5 | 20 | 3 | 13 | 45 |
-| 360d | 2025-12-05 | 16 | 39 | 20 | 33 | 13 | 118 |
-| last720d | 2024-12-10 | 16 | 39 | 20 | 33 | 13 | 159 |
+| 30d | 2026-11-01 | 9 | 0 | 1 | 0 | 0 | 51 |
+| last60d | 2026-10-02 | 9 | 1 | 1 | 0 | 2 | 52 |
+| 90d | 2026-09-02 | 9 | 3 | 2 | 1 | 3 | 56 |
+| last180d | 2026-06-04 | 19 | 13 | 8 | 7 | 9 | 109 |
+| 360d | 2025-12-06 | 25 | 47 | 8 | 37 | 9 | 182 |
+| last720d | 2024-12-11 | 25 | 47 | 8 | 37 | 9 | 244 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [claude-usage-phuryn-1.5.5.vsix](https://github.com/phuryn/claude-usage/releases/download/v1.5.5/claude-usage-phuryn-1.5.5.vsix) | 231.1 KiB | `other` |
+| [claude-usage-phuryn-1.7.1.vsix](https://github.com/phuryn/claude-usage/releases/download/v1.7.1/claude-usage-phuryn-1.7.1.vsix) | 115.7 KiB | `other` |
 
 ## Improve this data
 
@@ -70,4 +70,4 @@ Install metadata for claude-usage lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:42:12Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:52:33Z._
