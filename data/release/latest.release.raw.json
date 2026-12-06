@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 118496,
       "digest": "sha256:36ee7f480fed34e793e0c9678afe3be82af80fc0f0de9cf18f757adefc41611e",
-      "download_count": 12,
+      "download_count": 18,
       "created_at": "2026-12-01T11:26:35Z",
       "updated_at": "2026-12-01T11:26:35Z",
       "browser_download_url": "https://github.com/phuryn/claude-usage/releases/download/v1.7.1/claude-usage-phuryn-1.7.1.vsix"
