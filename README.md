@@ -38,7 +38,7 @@ Total: **15,592** lines of code across **38** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,381 · **Forks**: 420 · **Open issues**: 49 · **Contributors**: 33
+- **Stars**: 2,384 · **Forks**: 421 · **Open issues**: 49 · **Contributors**: 33
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **15,592** lines of code across **38** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 3 | 0 |
-| last60d | 2026-11-02 | 9 | 0 | 2 | 0 | 3 | 51 |
-| 90d | 2026-10-03 | 9 | 1 | 2 | 0 | 5 | 52 |
-| last180d | 2026-07-05 | 10 | 10 | 8 | 4 | 11 | 69 |
-| 360d | 2026-01-06 | 25 | 47 | 9 | 37 | 12 | 182 |
-| last720d | 2025-01-11 | 25 | 47 | 9 | 37 | 12 | 244 |
+| 30d | 2026-12-03 | 0 | 0 | 1 | 0 | 3 | 0 |
+| last60d | 2026-11-03 | 9 | 0 | 2 | 0 | 3 | 51 |
+| 90d | 2026-10-04 | 9 | 1 | 2 | 0 | 5 | 52 |
+| last180d | 2026-07-06 | 10 | 9 | 8 | 4 | 11 | 69 |
+| 360d | 2026-01-07 | 25 | 47 | 9 | 37 | 12 | 182 |
+| last720d | 2025-01-12 | 25 | 47 | 9 | 37 | 12 | 244 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for claude-usage lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T08:04:59Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:15:36Z._
